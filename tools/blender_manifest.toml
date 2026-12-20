@@ -3,7 +3,7 @@ schema_version = "1.0.0"
 id = "shell_lab"
 version = "1.0.0"
 name = "Shell Lab"
-tagline = "Seashells with the Raup model, with open aperture and banded material"
+tagline = "Seashells with the Raup model, open aperture, banded material"
 maintainer = "Drakan <drakan.addons@gmail.com>"
 type = "add-on"
 
